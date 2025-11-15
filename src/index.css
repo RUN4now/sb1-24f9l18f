@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Radley', serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'DM Serif Text', serif;
+  }
+}
+
+@layer utilities {
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .animate-fadeIn {
+    animation: fadeIn 0.3s ease-out;
+  }
+
+  .animate-scaleIn {
+    animation: scaleIn 0.3s ease-out;
+  }
+
+  .section-fade {
+    position: relative;
+  }
+
+  .section-fade::after {
+    content: '';
+    position: absolute;
+    bottom: -100px;
+    left: 0;
+    right: 0;
+    height: 200px;
+    pointer-events: none;
+  }
+
+  .hero-fade::after {
+    background: linear-gradient(180deg, transparent 0%, rgba(255, 255, 255, 0.3) 70%, rgba(255, 255, 255, 0.6) 100%);
+  }
+
+  .hero-fade.dark::after {
+    background: linear-gradient(180deg, transparent 0%, rgba(17, 17, 51, 0.3) 70%, rgba(17, 17, 51, 0.6) 100%);
+  }
+
+  .collections-fade::after {
+    background: linear-gradient(180deg, rgba(245, 245, 244, 0.4) 0%, rgba(245, 245, 244, 0.8) 50%, rgba(245, 245, 244, 1) 100%);
+  }
+
+  .collections-fade.dark::after {
+    background: linear-gradient(180deg, rgba(17, 17, 51, 0.4) 0%, rgba(17, 17, 51, 0.8) 50%, rgba(17, 17, 51, 1) 100%);
+  }
+
+  .products-fade::after {
+    background: linear-gradient(180deg, transparent 0%, rgba(245, 245, 244, 0.3) 70%, rgba(245, 245, 244, 0.6) 100%);
+  }
+
+  .products-fade.dark::after {
+    background: linear-gradient(180deg, transparent 0%, rgba(17, 17, 51, 0.3) 70%, rgba(17, 17, 51, 0.6) 100%);
+  }
+
+  .about-fade::after {
+    background: linear-gradient(180deg, rgba(245, 245, 244, 0.4) 0%, rgba(245, 245, 244, 0.8) 50%, rgba(245, 245, 244, 1) 100%);
+  }
+
+  .about-fade.dark::after {
+    background: linear-gradient(180deg, rgba(17, 17, 51, 0.4) 0%, rgba(17, 17, 51, 0.8) 50%, rgba(17, 17, 51, 1) 100%);
+  }
+
+  .faq-fade::after {
+    background: linear-gradient(180deg, transparent 0%, rgba(245, 245, 244, 0.3) 70%, rgba(245, 245, 244, 0.6) 100%);
+  }
+
+  .faq-fade.dark::after {
+    background: linear-gradient(180deg, transparent 0%, rgba(17, 17, 51, 0.3) 70%, rgba(17, 17, 51, 0.6) 100%);
+  }
+
+  .consultation-fade::after {
+    background: linear-gradient(180deg, rgba(245, 245, 244, 0.4) 0%, rgba(245, 245, 244, 0.8) 50%, rgba(245, 245, 244, 1) 100%);
+  }
+
+  .consultation-fade.dark::after {
+    background: linear-gradient(180deg, rgba(17, 17, 51, 0.4) 0%, rgba(17, 17, 51, 0.8) 50%, rgba(17, 17, 51, 1) 100%);
+  }
+
+  .rarefind-fade::after {
+    background: linear-gradient(180deg, transparent 0%, rgba(120, 53, 15, 0.3) 70%, rgba(120, 53, 15, 0.6) 100%);
+  }
+
+  .contact-fade::after {
+    background: linear-gradient(180deg, transparent 0%, rgba(245, 245, 244, 0.3) 70%, rgba(245, 245, 244, 0.6) 100%);
+  }
+
+  .contact-fade.dark::after {
+    background: linear-gradient(180deg, transparent 0%, rgba(17, 17, 51, 0.3) 70%, rgba(17, 17, 51, 0.6) 100%);
+  }
+}
